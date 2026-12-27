@@ -1,0 +1,5 @@
+Structural_Block,Sequential_Incremental_Pct,Sequential_Cumulative_Pct,Shapley_Attribution_Pct,Perm_Min_Pct,Perm_Max_Pct
+1. Endemic Persistence Memory (Lag-1),65.79,65.79,36.45,15.37,65.79
+2. Monsoon Hydrological Forcing (Rainfall & Wetness),22.86,88.66,27.33,1.66,63.43
+3. Thermal-Humidity Stress (VPD & DTR),4.46,93.12,24.48,3.01,54.58
+4. Secular Trajectory (2011-2021),1.17,94.29,6.02,0.17,13.12

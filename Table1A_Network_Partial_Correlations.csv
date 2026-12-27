@@ -1,0 +1,12 @@
+Node_1,Node_2,Partial_Rho,P_Value
+Malaria,Memory,0.872,0
+Malaria,Rainfall,0.295,8e-4
+Malaria,DTR,-0.489,0
+Memory,Rainfall,-0.497,0
+Memory,Wetness,0.197,0.0264
+Memory,DTR,0.344,1e-4
+Rainfall,Wetness,0.195,0.0279
+Rainfall,VPD,-0.3,6e-4
+Rainfall,DTR,-0.324,2e-4
+Wetness,VPD,-0.602,0
+VPD,DTR,0.259,0.0032

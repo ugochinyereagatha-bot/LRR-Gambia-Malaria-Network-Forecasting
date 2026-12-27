@@ -1,0 +1,4 @@
+Regime,q75_cases,Thresh_P10,Thresh_P15,Thresh_P20,Boot_P15_Low,Boot_P15_High
+Pre-SMC Era (2011-2014),644,-0.94,-0.63,-0.34,-1.01,0.58
+SMC Scale-Up Era (2015-2017),430,-0.25,-0.08,0.14,-0.5,0.93
+Sustained Control Era (2018-2021),268.5,-0.16,0.04,0.18,-1.25,1.11
